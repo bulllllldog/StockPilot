@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:sqlite:stockpilot.db
+    driver-class-name: org.sqlite.JDBC
+  jpa:
+    database-platform: org.hibernate.community.dialect.SQLiteDialect
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+
+api:
+  alpha-vantage:
+    key: your_alpha_vantage_key
+  fmp:
+    key: your_fmp_key
+  news:
+    key: your_news_api_key
